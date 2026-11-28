@@ -4717,3 +4717,10 @@ MissSophieReade:
   x: MissSophieReade
   file: docs/M/MissSophieReade.md
   status: 90
+
+SellyKat:
+  name: Selly Kat
+  region: 越南
+  x: sellykat_18vn
+  file: docs/S/SellyKat.md
+  status: 85
