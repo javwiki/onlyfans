@@ -4724,3 +4724,10 @@ SellyKat:
   x: sellykat_18vn
   file: docs/S/SellyKat.md
   status: 85
+
+DadaSr:
+  name: dada-sr
+  region: 泰国
+  x: GraFf0987l
+  file: docs/D/DadaSr.md
+  status: 70
