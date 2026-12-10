@@ -19,7 +19,7 @@
 - [@senyasenyanko](./senyasenyanko.md) — 柚月せな
 - [@seoahn28_](./seo_ahn.md) — Ahn Seo Yeon
 - [SeoaliveDodo](./SeoaliveDodo.md) — 서아
-- [@Seulbi](./Seulbi.md) — 瑟妃
+- [Seulbi](./Seulbi.md) — 瑟雨 / 瑟妃
 - [Shanghaixixi](./Shanghaixixi.md) — 上海西西
 - [Shaonvqiangxieshi](./Shaonvqiangxieshi.md) — 少女枪械师
 - [Shengyouxiaomeimo](./Shengyouxiaomeimo.md) — 声优小魅魔
@@ -29,6 +29,7 @@
 - [@shrooms_q](./shrooms_q.md) — Q
 - [@shuyangbabe](./shuyangbabe.md) — 南忘
 - [@Silvanalee88](./Silvanalee88.md) — Silvana Lee
+- [@BbygirlRoos](./SincerelyRoos.md) — SincerelyRoos
 - [@SingaporeLily](./SingaporeLily.md) — Ladyboy Lily 🏳️‍⚧️
 - [Sirenwanwu](./Sirenwanwu.md) — 私人玩物
 - [@Sisdon8](./Sisdon8.md) — Sisdon

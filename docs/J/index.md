@@ -20,7 +20,7 @@
 - [@jiangkeai520](./Jiangkeai.md) — 江可爱
 - [Jikey](./Jikey.md) — Jikey
 - [jinjinzara302](./jinjinzara302.md) — 베베앙
-- [Jjangjjanggeol](./Jjangjjanggeol.md) — 짱짱걸门把手
+- [Jjangjjanggeol](./Jjangjjanggeol.md) — 짱짱걸（문고리）
 - [@zziongzzang](./JJiongwltn9818winktv.md) — 찌옹
 - [joycezarza](./joycezarza.md) — Joyce Zarza
 - [Jugensihan](./Jugensihan.md) — 巨根思涵

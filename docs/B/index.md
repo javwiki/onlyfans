@@ -16,6 +16,7 @@
 - [Baolongnatasha](./Baolongnatasha.md) — 暴龙娜塔莎 / 无敌暴龙战神
 - [@BarbieDDolls](./BarbieDDolls.md) — BarbieDDoll
 - [Bayueweiyang](./Bayueweiyang.md) — 八月未央 / 未央
+- [Bbibang](./Bbibang.md) — 朴妮唛 / 비비앙
 - [@bebe5200000](./bebe5200000.md) — Bebe
 - [@Bella84429Bella](./Bella84429Bella.md) — Bella 錢昱慈
 - [@BellaHancockTS](./BellaHancockTS.md) — Bella Hancock TS 🏳️‍⚧️

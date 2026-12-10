@@ -1,14 +1,25 @@
-# 朴妮唛
+---
+tags: [日本]
+---
+
+# pun2
+
+| 项目 | 内容 |
+|------|------|
+| **用户名** | `Punima2` |
+| **显示名** | pun2 |
+| **地区** | 🇯🇵 日本（简介自述生于大阪、现居神户） |
 
 ## 📝 简介
 
-朴妮唛（Punima2），韩国籍成人内容创作者，出生于日本大阪，现居神户。她以性感火辣的风格在OnlyFans等平台发布独家写真和视频，凭借混血气质和傲人身材在亚洲地区拥有较高知名度。X平台账号 @punima2（显示名 pun2）仍可访问，简介显示"Born in Osaka JAPAN ; Lives in KOBE"，另有日文备用账号 punimaru1。经Bing搜索"Punima2 onlyfans"，未找到更多具体的公开资料。
+X @Punima2（显示名 pun2，2011 年 12 月注册）简介为「Born in Osaka JAPAN ; Lives in KOBE」，并列出日文账号 punimaru1（显示名 ぷにまる）。
+
+> 更正：本条旧版误把该账号记为韩国 KBJ 朴妮唛（비비앙），并填入韩国地区与 OnlyFans 等说法。据아시아경제／동아일보 2012 年核查，「朴妮唛／박니마」是中国网友为 WinkTV BJ 비비앙 杜撰的身份，与 @Punima2 的简介及日文备用账号对不上，无证据表明是同一人。本条已移除上述归属表述；朴妮唛／비비앙 见 [Bbibang 条目](../B/Bbibang.md)。资料核对日期：2026-12-10。
 
 ## 🔗 相关链接
 
-- [X / Twitter](https://x.com/Punima2) — 可用（@punima2 / pun2）
-- [X / Twitter 备用](https://x.com/punimaru1) — 日文备用账号
-- [Bing 搜索](https://www.bing.com/search?q=Punima2+onlyfans)
+- [X / Twitter @Punima2](https://x.com/Punima2) — 显示名 pun2
+- [X / Twitter @punimaru1](https://x.com/punimaru1) — 简介中列出的日文账号，显示名 ぷにまる
 
 ---
 

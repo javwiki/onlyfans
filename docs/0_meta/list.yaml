@@ -995,7 +995,7 @@ Asiafox:
   status: 80
 
 Jjangjjanggeol:
-  name: 짱짱걸门把手
+  name: 짱짱걸（문고리）
   region: 韩国
   file: docs/J/Jjangjjanggeol.md
   status: 80
@@ -1088,9 +1088,8 @@ Kexiaodedanchun:
   status: 80
 
 Seulbi:
-  name: 瑟妃
+  name: 瑟雨 / 瑟妃
   region: 韩国
-  x: Seulbi
   file: docs/S/Seulbi.md
   status: 70
 
@@ -1422,8 +1421,8 @@ Tutu:
   status: 70
 
 Punima2:
-  name: 朴妮唛
-  region: 韩国
+  name: pun2
+  region: 日本
   x: Punima2
   file: docs/P/Punima2.md
   status: 80
@@ -4731,3 +4730,22 @@ DadaSr:
   x: GraFf0987l
   file: docs/D/DadaSr.md
   status: 70
+
+Bbibang:
+  name: 朴妮唛 / 비비앙
+  region: 韩国
+  file: docs/B/Bbibang.md
+  status: 80
+
+HaeunWinkTV:
+  name: 하은（WinkTV BJ）
+  region: 韩国
+  file: docs/H/HaeunWinkTV.md
+  status: 70
+
+SincerelyRoos:
+  name: SincerelyRoos
+  region: 荷兰
+  x: BbygirlRoos
+  file: docs/S/SincerelyRoos.md
+  status: 80
