@@ -18,6 +18,7 @@
 - [@lust4lexi](./AlexisArias.md) — Alexis Arias / Lexi2Legit
 - [@alice12191993](./alice12191993.md) — 乙アリスの日常💓🐥⸒⸒9/26.27コスホリ
 - [@alice_milkkers](./alice_milkkers.md) — Aoki
+- [@Alice_Kanata_](./AliceKanata.md) — 彼方ありす
 - [AliceNANA](./AliceNANA.md) — AliceNANA
 - [alinaxmei](./alinaxmei.md) — Alina Mei
 - [AlisaAmore](./AlisaAmore.md) — Alisa Amore

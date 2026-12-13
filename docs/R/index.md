@@ -18,6 +18,7 @@
 - [@rin_japan518](./rin_japan518.md) — Ren Katsuki Official 🇯🇵
 - [@rio_hcup_fantia](./rio_hcup_fantia.md) — りお
 - [ririca](./ririca.md) — ririca
+- [@ririkoloveee](./ririkoloveee.md) — 莉莉子
 - [@RirisuAmano](./RirisuAmano.md) — 天野リリス
 - [@RitaAkira](./RitaAkira.md) — Rita Akira
 - [@_littlerobin_1](./Robin_Grey.md) — Robin Grey
