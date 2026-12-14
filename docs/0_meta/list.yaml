@@ -3832,11 +3832,11 @@ ee__79b:
   status: 80
 
 emiilyemika:
-  name: Emily Emika
-  region: 美国
+  name: Emily Emika / Victoria Ramos
+  region: 阿根廷
   x: emiilyemika
   file: docs/E/emiilyemika.md
-  status: 80
+  status: 90
 
 Emilygrey_:
   name: e
@@ -4537,12 +4537,6 @@ VenusLux:
   x: VenusLux
   file: docs/V/VenusLux.md
   status: 80
-
-Victoria_Ramos:
-  name: Victoria Ramos
-  region: 未知
-  file: docs/V/Victoria_Ramos.md
-  status: 50
 
 vittorialagar:
   name: Vicats

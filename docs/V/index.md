@@ -11,7 +11,6 @@
 - [@VenusLux](./VenusLux.md) — Venus Lux
 - [@veritabledxzx22](./veritabledxzx22.md) — ようよう〜
 - [@VERONlCA0804](./veronlca0804.md) — 小猫咪 VERONICA0804
-- [Victoria_Ramos](./Victoria_Ramos.md) — Victoria Ramos
 - [@vittorialagar](./vittorialagar.md) — Vicats
 - [@vivibabe](./vivibabe.md) — vivibabe
 - [@viviennexvo](./viviennexvo.md) — vivi ✧˖°

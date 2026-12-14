@@ -16,7 +16,7 @@
 - [@TUTUElise](./Elisetutu.md) — 谭晓彤（兔兔）
 - [ellie_is_wet](./ellie_is_wet.md) — Ellie Kim >⩊<
 - [@EllieLeen1](./EllieLeen1.md) — Ellie Leen
-- [@emiilyemika](./emiilyemika.md) — Emily Emika
+- [@emiilyemika](./emiilyemika.md) — Emily Emika / Victoria Ramos
 - [@TheEmilyBloom](./EmilyBloom.md) — Emily Bloom
 - [@Emilygrey_](./Emilygrey_.md) — e
 - [@empressellievip](./empressellievip.md) — Ellie The Empress
