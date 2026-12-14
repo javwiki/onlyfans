@@ -41,6 +41,7 @@
 - [@AnnaBellPeaksXX](./AnnaBellPeaksXX.md) — Anna Bell Peaks
 - [@AnnaDelosShow](./AnnaDelosShow.md) — Anna Delos
 - [@aoki__alice](./aoki__alice.md) — Aoki Alice 🍒
+- [@neruneru_onisan](./AoyamaNeru.md) — 青山ネル
 - [Apple](./Apple.md) — 사과
 - [@aprilmaxima](./aprilmaxima.md) — aprilmaxima
 - [@Arabellaaaaxoxo](./Arabellaaaaxoxo.md) — Arabella 🌹🍒💦❤️

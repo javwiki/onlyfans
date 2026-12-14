@@ -4763,3 +4763,10 @@ AliceKanata:
   x: Alice_Kanata_
   file: docs/A/AliceKanata.md
   status: 80
+
+AoyamaNeru:
+  name: 青山ネル / Aoyama Neru
+  region: 日本
+  x: neruneru_onisan
+  file: docs/A/AoyamaNeru.md
+  status: 80
