@@ -4770,3 +4770,10 @@ AoyamaNeru:
   x: neruneru_onisan
   file: docs/A/AoyamaNeru.md
   status: 80
+
+Pixie:
+  name: Pixie
+  region: 未知
+  x: PPiXXiEE11
+  file: docs/P/Pixie.md
+  status: 80
