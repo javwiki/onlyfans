@@ -4777,3 +4777,17 @@ Pixie:
   x: PPiXXiEE11
   file: docs/P/Pixie.md
   status: 80
+
+BunnyAyu:
+  name: Bunny Ayu
+  region: 美国
+  x: BunnyAyu
+  file: docs/B/BunnyAyu.md
+  status: 80
+
+Anisyia:
+  name: Anisyia
+  region: 未知
+  x: Anisyia
+  file: docs/A/Anisyia.md
+  status: 80

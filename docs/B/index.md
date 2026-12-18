@@ -31,6 +31,7 @@
 - [@bu_ivv](./bu_ivv.md) — bu_ivv
 - [Buchunxuemei](./Buchunxuemei.md) — 不纯学妹 / 树屋灵灵 / lucy_1811
 - [@bunny36brownie](./bunny36brownie.md) — Bunny Brownie
+- [@BunnyAyu](./BunnyAyu.md) — Bunny Ayu
 - [@bunnybunnylove](./bunnybunnylove.md) — 爱露露
 - [@bunnydelphine](./bunnydelphine.md) — Belle Delphine
 - [@BustyEma](./BustyEma.md) — BustyEma_ official

@@ -36,6 +36,7 @@
 - [@angelicfukdoll](./angelicfukdoll.md) — natalia 🌹
 - [@angellicagood](./angellicagood.md) — Angellica Good 💕（0.2% OF）
 - [@AnijNicole](./AnijNicole.md) — ANIJ
+- [@Anisyia](./Anisyia.md) — Anisyia
 - [Anji](./Anji.md) — 安吉
 - [Anna](./Anna.md) — 钱宝宝 / 玉兔兔
 - [@AnnaBellPeaksXX](./AnnaBellPeaksXX.md) — Anna Bell Peaks
