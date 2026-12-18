@@ -119,6 +119,7 @@ Ui_Eve69:
 krebs_tina71418:
   name: 乙葉らら
   region: 日本
+  x: krebs_tina71418
   file: docs/K/krebs_tina71418.md
   status: 80
 
@@ -4790,4 +4791,11 @@ Anisyia:
   region: 未知
   x: Anisyia
   file: docs/A/Anisyia.md
+  status: 80
+
+YanoAiri:
+  name: やのあいり
+  region: 日本
+  x: xusa4x
+  file: docs/Y/YanoAiri.md
   status: 80

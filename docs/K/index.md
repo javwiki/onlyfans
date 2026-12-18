@@ -34,7 +34,7 @@
 - [@kimmysun_](./kkimkkimmy.md) — KimmySun☀️
 - [@_KOMACHI_1](./_KOMACHI_1.md) — こまち.小丁
 - [@KorinaKova](./KorinaKova.md) — Korina Kova
-- [krebs_tina71418](./krebs_tina71418.md) — 乙葉らら
+- [@krebs_tina71418](./krebs_tina71418.md) — 乙葉らら
 - [@kuaijiu_jium](./kuaijiu_jium.md) — 极品妖畜苦艾酒
 - [@kxobunny](./kxobunny.md) — Kiana 🎀
 - [@kxoktty](./kxoktty.md) — Kiana 👸🏼

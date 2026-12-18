@@ -8,6 +8,7 @@
 
 - [Yajiangjiangjiang](./Yajiangjiangjiang.md) — 丫酱酱酱
 - [@Yanfengjiao](./Yanfengjiao.md) — 闫凤娇
+- [@xusa4x](./YanoAiri.md) — やのあいり
 - [@Yanpanpan](./Yanpanpan.md) — 闫盼盼
 - [Yaomeinvwanghulijing](./Yaomeinvwanghulijing.md) — 妖媚女王狐狸精
 - [Yaoyaoxiaoyaojing](./Yaoyaoxiaoyaojing.md) — 瑶瑶小妖精
