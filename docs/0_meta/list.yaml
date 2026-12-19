@@ -231,7 +231,7 @@ yuringomen:
   region: 日本
   x: yuringomen
   file: docs/Y/yuringomen.md
-  status: 80
+  status: 85
 
 yuzichucunqi:
   name: 鱼籽储存器
@@ -4799,3 +4799,10 @@ YanoAiri:
   x: xusa4x
   file: docs/Y/YanoAiri.md
   status: 80
+
+alicedelish:
+  name: Alice Delish
+  region: 俄罗斯
+  x: alicedelish
+  file: docs/A/alicedelish.md
+  status: 85
